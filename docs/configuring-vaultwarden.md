@@ -178,6 +178,7 @@ Take a look at:
 Refer to [the official documentation](https://github.com/dani-garcia/vaultwarden/blob/main/.env.template) for a complete list of Vaultwarden's config options that you can put in `vaultwarden_environment_variables_additional_variables`.
 
 If your inventory sets `vaultwarden_http_header_xss_protection`, remove it. The role no longer uses this setting to override the deprecated `X-XSS-Protection` header in Traefik.
+
 Use Vaultwarden's built-in Content Security Policy. To allow additional origins, set `vaultwarden_config_allowed_iframe_ancestors` for embedding or `vaultwarden_config_allowed_connect_src` for connections. Leave `vaultwarden_http_header_content_security_policy` unset to let Vaultwarden supply that policy.
 
 ## Installing
